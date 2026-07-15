@@ -1,0 +1,9 @@
+﻿.venv/
+activate/
+backend/activate/
+__pycache__/
+*.pyc
+backend/.env
+node_modules/
+uvicorn_log.txt
+dist/
